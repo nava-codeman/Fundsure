@@ -1,0 +1,10 @@
+{
+  "name": "fundsure-root",
+  "version": "1.0.0",
+  "description": "Root project directory for FundSure",
+  "scripts": {
+    "dev": "npx -y concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server"
+  }
+}

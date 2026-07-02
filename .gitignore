@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env
+*.local
+.DS_Store
+server/data/store/
+client/public/hero-video.mp4
